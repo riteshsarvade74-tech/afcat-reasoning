@@ -1,0 +1,445 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "afcat-2025-1-q76",
+   "topic": "coding",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "PRAG : QTDK :: STOP : ?",
+   "image": null,
+   "options": [
+    "LMNP",
+    "BDFE",
+    "TVRT",
+    "QSTG"
+   ],
+   "answer": 2,
+   "why_correct": "From PRAG to QTDK the letters move +1, +2, +3, +4 (P→Q, R→T, A→D, G→K). Apply the same to STOP: S→T, T→V, O→R, P→T, giving TVRT.",
+   "why_wrong": [
+    "The first letter must be S + 1 = T, but this starts with L.",
+    "The first letter must be S + 1 = T, but this starts with B.",
+    null,
+    "The first letter must be S + 1 = T, but this starts with Q."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q84",
+   "topic": "figure-series",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "The problem figures follow a series. Which answer figure completes it?",
+   "image": "figures/afcat-2025-1-q84.png",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "answer": 2,
+   "why_correct": "The dot goes right, centre, left, so next it is in the centre. The arrow alternates single head and double head, so the fourth is double. The + is right, right, left, so next it is left. Only C has all three.",
+   "why_wrong": [
+    "A has a single-headed arrow. The fourth arrow must be double-headed.",
+    "B has the dot on the right and the + on the right. The dot must be in the centre and the + on the left.",
+    null,
+    "D has the dot on the right, a single-headed arrow and the + on the right."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q85",
+   "topic": "figure-analogy",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "A is related to B in the same way as C is related to D. Which option should be C?",
+   "image": "figures/afcat-2025-1-q85.png",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 1,
+   "why_correct": "From A to B each symbol moves to a fixed new place and the arrow turns 90° anticlockwise. Work backwards from D: C needs the rectangular bubble top-left, the marker top-right, the arrow (pointing up) in the centre, the oval bubble bottom-left and the cloud bubble bottom-right. That is Figure 2.",
+   "why_wrong": [
+    "Figure 1 has the oval bubble top-left and the rectangular bubble bottom-left. These two are swapped.",
+    null,
+    "In Figure 3 the arrow points left, as in D. It must point up so that a 90° anticlockwise turn gives left.",
+    "In Figure 4 the arrow points down. It must point up."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q86",
+   "topic": "venn",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Which Venn diagram best shows the relationship between Electrical Appliance, Refrigerator and Freezer?",
+   "image": "figures/afcat-2025-1-q86.png",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 1,
+   "why_correct": "Refrigerators and freezers are both electrical appliances, so both circles sit inside the big one. They overlap because many units are both (fridge-freezers).",
+   "why_wrong": [
+    "Three overlapping circles would mean some refrigerators and freezers are not electrical appliances.",
+    null,
+    "Here one class stands completely apart, but all three are connected.",
+    "Here one of the three is outside the others, but both refrigerators and freezers are electrical appliances."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q88",
+   "topic": "classification",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Which term does not fit into the group?",
+   "image": null,
+   "options": [
+    "Kalahari",
+    "Sahara",
+    "Gobi",
+    "Sunderban"
+   ],
+   "answer": 3,
+   "why_correct": "Kalahari, Sahara and Gobi are deserts. The Sundarbans is a mangrove forest.",
+   "why_wrong": [
+    "Kalahari is a desert in southern Africa, so it belongs with the group.",
+    "Sahara is a desert in Africa, so it belongs with the group.",
+    "Gobi is a desert in Asia, so it belongs with the group.",
+    null
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q90",
+   "topic": "blood",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "A is the mother of B. B is the sister of C. C is the father of D. D is the brother of E. E is the husband of F. F is the sister of G. How is C related to F?",
+   "image": null,
+   "options": [
+    "Mother",
+    "Sister",
+    "Father",
+    "Husband's father"
+   ],
+   "answer": 3,
+   "why_correct": "C is the father of D, and D's brother E is therefore also C's son. F is E's wife. So C is the father of F's husband.",
+   "why_wrong": [
+    "C is a father, so C is male and cannot be anyone's mother.",
+    "C is male (father of D), so cannot be a sister.",
+    "C is the father of F's husband E, not of F.",
+    null
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q92",
+   "topic": "series",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "What comes next?  543, 518, 495, 474, 455, ?",
+   "image": null,
+   "options": [
+    "444",
+    "442",
+    "440",
+    "438"
+   ],
+   "answer": 3,
+   "why_correct": "The gaps are 25, 23, 21, 19. The next gap is 17, so 455 − 17 = 438.",
+   "why_wrong": [
+    "455 − 444 = 11. The gap should be 17.",
+    "455 − 442 = 13. The gap should be 17.",
+    "455 − 440 = 15. The gap should be 17.",
+    null
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q93",
+   "topic": "dot",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Which figure allows a dot to be placed in the same way as in figure (X)?",
+   "image": "figures/afcat-2025-1-q93.png",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "answer": 1,
+   "why_correct": "In (X) the dot is inside the star and the square but outside the circle. Only B has a region like that: the right arm of the star, inside the square and clear of the circle.",
+   "why_wrong": [
+    "In A, every part shared by the star and square is also inside the circle.",
+    null,
+    "In C, every part shared by the star and square is also inside the circle.",
+    "In D, there is no region inside the star and square but outside the circle."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q95",
+   "topic": "figure-series",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Which figure should replace the question mark?",
+   "image": "figures/afcat-2025-1-q95.png",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 2,
+   "why_correct": "Each step, every symbol moves one place along the same cycle: top-left → centre → top-right → bottom-right → bottom-left → top-left. From the fourth figure: target top-left, diamond top-right, 1 in the centre, pentagon bottom-left, 2 bottom-right.",
+   "why_wrong": [
+    "Figure 1 has the pentagon in the centre. The circled 1 should be there.",
+    "Figure 2 has the target in the centre. It should be top-left.",
+    null,
+    "Figure 4 has the pentagon top-left and the diamond in the centre. The target belongs top-left."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q96",
+   "topic": "ranking",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "In a line, Indra is 7th from the left and Jaya is 5th from the right. When they swap positions, Jaya is 19th from the right. What is Indra's new position from the left?",
+   "image": null,
+   "options": [
+    "21st",
+    "19th",
+    "23rd",
+    "20th"
+   ],
+   "answer": 0,
+   "why_correct": "After the swap Jaya stands in Indra's old place: 7th from left and 19th from right, so the line has 7 + 19 − 1 = 25. Indra takes Jaya's old place, 5th from right = 25 − 5 + 1 = 21st from left.",
+   "why_wrong": [
+    null,
+    "19th is Jaya's new position from the right. Indra's place from the left is 25 − 5 + 1 = 21.",
+    "23rd would need a line of 27. The line has 25.",
+    "20th forgets to add 1: 25 − 5 + 1 = 21."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q98",
+   "topic": "analogy",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Tiger : Cub :: Elephant : ?",
+   "image": null,
+   "options": [
+    "Foal",
+    "Calf",
+    "Puppy",
+    "Lamb"
+   ],
+   "answer": 1,
+   "why_correct": "A cub is a young tiger. A young elephant is a calf.",
+   "why_wrong": [
+    "A foal is a young horse.",
+    null,
+    "A puppy is a young dog.",
+    "A lamb is a young sheep."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2025-1-q99",
+   "topic": "syllogism",
+   "source": "AFCAT 2025 (1) PYQ",
+   "question": "Statements: (1) All sides are lengths. (2) No length is breadth.\nConclusions: I. All lengths are sides. II. No breadth is side.",
+   "image": null,
+   "options": [
+    "Only conclusion I follows",
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Neither I nor II follows"
+   ],
+   "answer": 2,
+   "why_correct": "Sides are entirely inside lengths, and lengths never meet breadths. So no breadth can be a side (II). 'All sides are lengths' cannot be reversed, so I does not follow.",
+   "why_wrong": [
+    "I wrongly reverses 'All sides are lengths'. There may be lengths that are not sides.",
+    "II follows, but I does not: 'All A are B' never gives 'All B are A'.",
+    null,
+    "II does follow: a side is always a length, and no length is a breadth."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q81",
+   "topic": "pattern",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Which option figure replaces the question mark to complete the pattern?",
+   "image": "figures/afcat-2026-2-q81.png",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 0,
+   "why_correct": "The other three quarters each have a circle in the outer corner, an arrow, and a small diamond shape near the centre, turned by 90° from one quarter to the next. The missing top-right quarter needs the circle top-right, the arrow pointing right and the diamond bottom-left, with no extra lines.",
+   "why_wrong": [
+    null,
+    "Figure 2 has an extra long diagonal line that no other quarter has.",
+    "Figure 3 has a stepped shape instead of the small diamond, and its arrow points up.",
+    "Figure 4 has its arrow pointing up and different slanting lines. The top-right arrow should point right."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q82",
+   "topic": "clock-calendar",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "An accurate clock shows 16:20. By how many degrees will the hour hand rotate when the clock shows the mirror image of this time? (Vertical mirror.)",
+   "image": null,
+   "options": [
+    "180°",
+    "210°",
+    "100°",
+    "215°"
+   ],
+   "answer": 2,
+   "why_correct": "Mirror time = 11:60 − 4:20 = 7:40. From 4:20 to 7:40 is 3 h 20 min. The hour hand turns 30° per hour, so it moves 100°.",
+   "why_wrong": [
+    "180° would be 6 hours. The gap from 4:20 to 7:40 is 3 h 20 min.",
+    "210° would be 7 hours. The gap is 3 h 20 min.",
+    null,
+    "215° would be over 7 hours. The gap is 3 h 20 min."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q83",
+   "topic": "dice",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Two positions of the same dice are shown. The faces are L, M, N, β, π and θ. Which face is opposite M?",
+   "image": "figures/afcat-2026-2-q83.png",
+   "options": [
+    "L",
+    "β",
+    "N",
+    "θ"
+   ],
+   "answer": 0,
+   "why_correct": "The two views show L next to N, β, θ and π. The only face left to be opposite L is M.",
+   "why_wrong": [
+    null,
+    "β is seen touching L, so it is next to L. M is opposite L, the face never seen with it.",
+    "N is seen touching L. M is opposite L.",
+    "θ is seen touching L. M is opposite L."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q87",
+   "topic": "direction",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Neha walks 25 km south, turns left and walks 20 km, turns left again and walks 10 km, then turns right and walks 8 km to her school. What is the shortest distance and direction of the school from home?",
+   "image": null,
+   "options": [
+    "√1009 km, south-east",
+    "20 km, south-east",
+    "22 km, south-west",
+    "15√2 km, north-west"
+   ],
+   "answer": 0,
+   "why_correct": "South 25, then east 20, north 10, east 8. Net: 15 km south and 28 km east. Distance = √(15² + 28²) = √1009, towards south-east.",
+   "why_wrong": [
+    null,
+    "The direction is right, but the net 15 south and 28 east gives √1009, about 31.8 km.",
+    "She ends up east of home, not west.",
+    "She ends up south-east of home, not north-west."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q91",
+   "topic": "figure-series",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Which figure completes the series?",
+   "image": "figures/afcat-2026-2-q91.png",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 3,
+   "why_correct": "One arrow is added each time. The triangle, circle and $ each move 45° clockwise round the box. The fifth figure has $ at the top, the circle at the left, the triangle at the bottom and five arrows. That is Figure 4.",
+   "why_wrong": [
+    "Figure 1 has $ on the left and the circle on the right. $ should be at the top.",
+    "Figure 2 has $ on the left. $ should be at the top.",
+    "Figure 3 has the triangle at the top. It should be at the bottom.",
+    null
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q92",
+   "topic": "venn",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Rectangle = Cricket, triangle = Football, circle (oval) = Hockey, square = Golf. How many players play exactly two of these sports?",
+   "image": "figures/afcat-2026-2-q92.png",
+   "options": [
+    "25",
+    "69",
+    "31",
+    "16"
+   ],
+   "answer": 1,
+   "why_correct": "Add the regions covered by exactly two shapes: 11 + 25 + 21 + 5 + 7 = 69.",
+   "why_wrong": [
+    "25 is only one of the two-sport regions (football and golf).",
+    null,
+    "31 plays golf only.",
+    "16 plays hockey only."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q93",
+   "topic": "math-ops",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "Which two signs must be interchanged to make this correct?  12 − 5 × 77 ÷ 11 + 17 = 70",
+   "image": null,
+   "options": [
+    "÷ and −",
+    "× and −",
+    "+ and −",
+    "+ and ×"
+   ],
+   "answer": 1,
+   "why_correct": "Swap × and −: 12 × 5 − 77 ÷ 11 + 17 = 60 − 7 + 17 = 70.",
+   "why_wrong": [
+    "Gives 12 ÷ 5 × 77 − 11 + 17, which is 190.8, not 70.",
+    null,
+    "Gives 12 + 5 × 77 ÷ 11 − 17 = 30, not 70.",
+    "Gives 12 − 5 + 77 ÷ 11 × 17 = 126, not 70."
+   ],
+   "needs_check": false
+  },
+  {
+   "id": "afcat-2026-2-q98",
+   "topic": "clock-calendar",
+   "source": "AFCAT 2026 (2) PYQ",
+   "question": "If 19 December 1965 was a Sunday, what day was 20 August 1981?",
+   "image": null,
+   "options": [
+    "Friday",
+    "Monday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "answer": 3,
+   "why_correct": "19 Dec 1965 to 19 Dec 1980 is 15 years with 4 leap days: 19 odd days = 5. From 19 Dec 1980 to 20 Aug 1981 is 244 days = 6 odd days. Sunday + 11 = Sunday + 4 = Thursday.",
+   "why_wrong": [
+    "Friday is one day too many. Count 4 leap days (1968, 1972, 1976, 1980).",
+    "Monday is off. The total shift is 5 + 6 = 11 days, which is 4 after removing a week.",
+    "Wednesday is one day short. Check the leap days and the 244-day count.",
+    null
+   ],
+   "needs_check": false
+  }
+ ]
+}
